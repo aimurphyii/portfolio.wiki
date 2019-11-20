@@ -1,4 +1,4 @@
-<h3 align="center">Aileen Murphy</h3>
+<h1 align="center">Aileen Murphy</h1>
 <h4 align="center">Full-stack Developer</h4>
 <p align="center">Seattle, WA | ai.murf2@gmail.com | 425-244-0179
 <br>
@@ -11,7 +11,7 @@ Clearances: TS/SCI (inactive), Secret (active)
 <p align="center"><em>US Air Force veteran and former science educator seeking dynamic career in the Pacific Northwest. Passionate about our natural environment and creating solutions with code.</em></p>
 
 
-#### TECHNICAL SKILLS
+## TECHNICAL SKILLS
 __Programming Languages:__ JavaScript (ES6), Swift, HTML, CSS, SQL, NoSQL
 
 __Tools:__ Git, GitHub, Heroku, Node JS, Postgres, MongoDB, React JS, Trello, VS Code, Xcode, Postman, REST APIs, AWS, SASS
@@ -20,7 +20,7 @@ __Operating systems:__ Windows, Mac, Linux
 
 __Foreign Languages:__ Korean, Japanese
 
-#### PROJECTS
+## PROJECTS
 __[Dynamite Cards](https://github.com/phoebe-assistant/dynamodb-test)__, September 2019
 
 *Code Fellows 401 midterm project, Alexa voice controlled flashcard app with database*
@@ -39,7 +39,7 @@ __[Music Wiz](https://github.com/the-game-masters/MusicWiz)__, Nov 2019
 * Mobile design, storyboarding and view controllers, game concept and flow
 * Swift 5.1, Xcode 11, Mediaplayer and Swift UI kits
 
-#### EDUCATION
+## EDUCATION
 __Certificate, Advanced Software Development: Full-Stack JavaScript__
 
 Code Fellows | Seattle, WA | 2019 
@@ -52,7 +52,7 @@ __AA, Korean Studies__
 
 Defense Language Institute | Presidio of Monterey, CA | 2012
 
-#### EXPERIENCE
+## EXPERIENCE
 __United States Air Force, Korean Cryptologic Language Analyst | SEPT 2010 – MAY 2014__
 * Compiled, analyzed, compared and refined data from diverse sources to create comprehensive intel products tailored to all levels of leadership and operators in the Special Operations and Intel communities 
 * Aided and collaborated on overhaul of training materials for incoming military Korean language analysts
@@ -63,7 +63,7 @@ __Environmental Science Center, Naturalist/Science Educator | JUNE 2009 – AUG 
 * Researched, wrote and taught age-level targeted environmental science curricula focused on local ecology and sustainable practices in Highline Public Schools
 * Taught outdoor summer camp and led youth summer day-programs emphasizing ecological literacy  through hands-on, experiential learning
 
-#### AWARDS 
+## AWARDS 
 Air Force Achievement Medal, United States Air Force
 
 Korean Consul General Award, Defense Language Institute
