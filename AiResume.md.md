@@ -26,7 +26,7 @@ __[Dynamite Cards](https://github.com/phoebe-assistant/dynamodb-test)__, Septemb
 *Code Fellows 401 midterm project, Alexa voice controlled flashcard app with database*
 * Project manager, initial concept and design, test handler
 * JavaScript; AWS Lambda, DynamoDB, Alexa Developer’s Console
-* 
+
 __[Multiple Intelligences Survey](https://aimurphyii.github.io/multiple-intelligences-survey)__, March 2019
 
 *Code Fellows Code 201 course final project, an educational survey*
